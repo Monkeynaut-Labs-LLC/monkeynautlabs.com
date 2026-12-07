@@ -121,11 +121,12 @@ const html = `<!doctype html>
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="/assets/og/monkeynaut-labs-og-preview.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="${canonical}"><link rel="icon" href="${up}favicon.ico" sizes="any"><link rel="icon" href="${up}assets/favicon/favicon-32x32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="${up}assets/favicon/apple-touch-icon.png"><link rel="stylesheet" href="${up}assets/styles.css?v=20260701">
+  <link rel="canonical" href="${canonical}"><link rel="icon" href="${up}favicon.ico" sizes="any"><link rel="icon" href="${up}assets/favicon/favicon-32x32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="${up}assets/favicon/apple-touch-icon.png"><link rel="stylesheet" href="${up}assets/styles.css?v=20261206">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header"><div class="shell header-inner"><a class="header-brand" href="${up}" aria-label="Monkeynaut Labs home"><img class="header-logo" src="${up}assets/brand/monkeynaut-labs-header-logo.png" alt="Monkeynaut Labs"></a><nav class="nav" aria-label="Primary navigation"><a href="${up}">Home</a><a href="${up}about/">About</a><a href="${up}apps/">Apps</a><a href="${up}support/">Support</a><a href="${up}privacy/">Privacy</a><a href="${up}contact/">Contact</a></nav></div></header>
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="shell page-hero"><div><h1>${esc(appName)} ${esc(pageTitle)}</h1><p class="policy-meta">${inline(meta)}</p></div></section>
     <section class="shell section policy-layout">
       <nav aria-label="${esc(pageTitle)} sections"><ul class="policy-nav">${nav}</ul></nav>
