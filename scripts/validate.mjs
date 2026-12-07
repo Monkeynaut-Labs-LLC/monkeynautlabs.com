@@ -25,6 +25,11 @@ for (const page of pages) {
     console.error(`${page}: missing title`);
     failures++;
   }
+  if (!/<body>\s*<a\b[^>]*href="#main-content"[^>]*>[^<]+<\/a>/.test(html) ||
+      !/<main id="main-content" tabindex="-1">/.test(html)) {
+    console.error(`${page}: missing keyboard skip link or focusable main content`);
+    failures++;
+  }
   for (const label of requiredLinks) {
     if (!html.includes(`>${label}<`) && !(label === "Privacy" && html.includes(">Privacy Policy<"))) {
       console.error(`${page}: missing navigation label ${label}`);
